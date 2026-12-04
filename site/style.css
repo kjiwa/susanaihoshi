@@ -1,0 +1,154 @@
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:400,700,700italic,400italic);
+
+a img{
+	border: 0;
+}
+
+html, body { height: 100%; margin: 0; padding: 0;}
+body {
+	background-color: #c9c9c9;
+	text-align: center;
+	font-family: "Georgia", sans;
+	font-size: 17px;
+}
+a {
+	color: #5B7E80;
+}
+a.titleAnchor {
+	color: inherit;
+	text-decoration:none;
+}
+
+img#bg,div.noClick {
+	position: fixed;
+	left:0;
+	top:0;
+	width:100%;
+	height:100%;
+}
+img#bg { z-index:-2; }
+div.noClick {
+	z-index:-1;
+	background-color: #000;
+	opacity:0;
+	filter:alpha(opacity=0); /* For IE8 and earlier */
+}
+div.container {
+	width: 740px;
+	*display: inline;  
+	*margin: 0 20px 0 20px;
+	display: inline-block;
+	margin-top: 15px;
+	text-align: center;*/
+	position: relative;
+	z-index: 10;
+}
+div.content, div.contentShadow{
+	position: relative;
+	bottom: 4px;
+	right: 4px;
+}
+div.contentShadow{
+	/*background: transparent url('images/shadow.png') repeat;
+	-moz-border-radius: 15px;
+	border-radius: 15px;*/
+}
+div.content{
+	background-color: #fff;
+	border: 1px solid #000;
+	-moz-border-radius: 15px;
+	border-radius: 15px;
+}
+div.contentHolder{
+	background-color: #d0dadf;
+	background-repeat: both;
+	-moz-border-radius: 15px;
+	border-radius: 15px;
+}
+div.titleHeading {
+	background-color: #E0FFFF;
+	background-image: url('images/pattern8-pattern-31c.png');
+	background-repeat: both;
+	width: 100%;
+	text-align: left;
+	-moz-border-radius: 15px 15px 0px 0px;
+	border-radius: 15px 15px 0px 0px;
+	font-weight: bolder;
+	vertical-align: middle;
+	width: 100%;
+	font-size: 26px;
+	font-family: arial;
+}
+img.titleText {
+	margin: 10px;
+}
+div.navHeading{
+	background-color: #7fb0b2;
+	/*background-image: url('images/pattern8-pattern-54b.png');*/
+	background-repeat: both;
+	width: 100%;
+	text-align: left;
+	font-weight: bolder;
+	vertical-align: middle;
+}
+div.navHeading a{
+	font-family: arial;
+	margin-left: 5px;
+	text-decoration: none;
+	font-size: 14px;
+	color: #000;
+}
+div.bodyContent{
+	margin: 30px 60px 30px 60px;
+	text-align: left;
+	min-height: 400px;
+	height:auto;
+}
+div.footer{
+	background-color: #E0FFFF;
+	background-image: url('images/pattern8-pattern-54b.png');
+	background-position: 0px 50px;
+	background-repeat: both;
+	width: 100%;
+	-moz-border-radius: 0px 0px 15px 15px;
+	border-radius: 0px 0px 15px 15px;
+	clear: both;
+}
+div.footerContent{
+	text-align: left;
+	margin: 10px 10px 0px 10px;
+}
+
+
+img.coverImg, img.coverImgRight {
+	border: 1px #93a8b7 solid;
+}
+img.coverImg {
+	float: left;
+	margin: 5px 20px 10px 0px;
+}
+img.coverImgRight {
+	float: right;
+	margin: 0 0px 10px 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+color: #0a6969;
+clear: both;
+}
+
+
+div.navHeading {
+	height: 14px;
+}
+div.menuHolder {
+}
+div.navHeading a, div.navHeading div.spacer {
+	float:left;
+	vertical-align: middle;
+}
+div.spacer {
+	margin-left: 5px;
+	margin-right: 5px;
+	margin-top: -5px;
+}
