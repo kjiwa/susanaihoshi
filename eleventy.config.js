@@ -37,6 +37,7 @@ async function gallery(photos, className = "") {
 
 export default function (config) {
   config.addPassthroughCopy("src/css");
+  config.addPassthroughCopy("src/js");
   config.addPassthroughCopy({ "src/Gazette review.pdf": "Gazette review.pdf" });
   config.addPassthroughCopy({ "src/images/tornCoverSmall.jpg": "img/cover.jpg" });
   config.addPassthroughCopy({

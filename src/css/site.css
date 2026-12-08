@@ -24,27 +24,27 @@
 :root {
   color-scheme: light dark;
 
-  --paper: light-dark(#fbfbf8, #10171b);
-  --wash: light-dark(#edf0ee, #17232a);
-  --ink: light-dark(#1b1f22, #e8eae6);
-  --muted: light-dark(#4d5a63, #aab6bc);
-  --link: light-dark(#165a73, #8fc9e0);
-  --rule: light-dark(#75838b, #61727b);
-  --band: light-dark(#14313d, #0a1c24);
+  --paper: #fbfbf8;
+  --wash: #edf0ee;
+  --ink: #1b1f22;
+  --muted: #4d5a63;
+  --link: #165a73;
+  --rule: #75838b;
+  --band: #14313d;
   --band-ink: #f4f6f4;
   --band-muted: #c3d2d8;
-  --gold: light-dark(#e3ad24, #d9a520);
+  --gold: #e3ad24;
 
-  --sky-low: light-dark(#4f7f91, #123240);
-  --sky-glow: light-dark(#e8d9ae, #2b4b58);
-  --peak: light-dark(#8aa6b4, #28434f);
-  --snow: light-dark(#f4f6f4, #8da4ae);
-  --ridge-far: light-dark(#3f6474, #17323d);
-  --ridge-near: light-dark(#234753, #10262e);
-  --water-far: light-dark(#a9c0bd, #24404c);
-  --water-near: light-dark(#2f5a6c, #0f2731);
-  --glint: light-dark(#f2e6c0, #7d98a3);
-  --shore: light-dark(#10262b, #08161b);
+  --sky-low: #4f7f91;
+  --sky-glow: #e8d9ae;
+  --peak: #8aa6b4;
+  --snow: #f4f6f4;
+  --ridge-far: #3f6474;
+  --ridge-near: #234753;
+  --water-far: #a9c0bd;
+  --water-near: #2f5a6c;
+  --glint: #f2e6c0;
+  --shore: #10262b;
 
   --serif: Newsreader, Georgia, serif;
   --sans: system-ui, sans-serif;
@@ -67,6 +67,29 @@
   --radius: 0.25rem;
   --line: 1px;
   --line-bold: 3px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #10171b;
+    --wash: #17232a;
+    --ink: #e8eae6;
+    --muted: #aab6bc;
+    --link: #8fc9e0;
+    --rule: #61727b;
+    --band: #0a1c24;
+    --gold: #d9a520;
+    --sky-low: #123240;
+    --sky-glow: #2b4b58;
+    --peak: #28434f;
+    --snow: #8da4ae;
+    --ridge-far: #17323d;
+    --ridge-near: #10262e;
+    --water-far: #24404c;
+    --water-near: #0f2731;
+    --glint: #7d98a3;
+    --shore: #08161b;
+  }
 }
 
 *,
@@ -303,6 +326,9 @@ img {
 .narrow {
   width: 12rem;
   max-width: 100%;
+}
+.thumb {
+  width: 7.8125rem;
 }
 .cover,
 .portrait {

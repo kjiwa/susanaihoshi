@@ -24,13 +24,4 @@ description: How to reach Susan Aihoshi.
   </div>
 </section>
 
-<script>
-  {
-    const slot = document.getElementById("email");
-    const link = document.createElement("a");
-    const address = `${slot.dataset.user}@${slot.dataset.domain}`;
-    link.href = `mailto:${address}`;
-    link.textContent = `Email ${address}`;
-    slot.replaceChildren(link);
-  }
-</script>
+<script src="js/contact.js"></script>

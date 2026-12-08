@@ -23,6 +23,11 @@ _require_cmd() {
 _extract_links() {
   _el_dir="$1"
   awk '
+    function emit(_target,    _n, _parts) {
+      if (_target == "") return
+      _n = split(FILENAME, _parts, "/")
+      printf "%s\t%s\n", _parts[_n], _target
+    }
     BEGIN { IGNORECASE = 1 }
     {
       _line = $0
@@ -32,9 +37,18 @@ _extract_links() {
         _line = substr(_line, RSTART + RLENGTH)
         sub(/^(href|src)[[:space:]]*=[[:space:]]*["\x27]/, "", _tok)
         sub(/["\x27]$/, "", _tok)
-        if (_tok != "") {
-          _n = split(FILENAME, _parts, "/")
-          printf "%s\t%s\n", _parts[_n], _tok
+        emit(_tok)
+      }
+      _line = $0
+      while (match(_line, /srcset[[:space:]]*=[[:space:]]*"[^"]*"/)) {
+        _tok = substr(_line, RSTART, RLENGTH)
+        _line = substr(_line, RSTART + RLENGTH)
+        sub(/^[^"]*"/, "", _tok)
+        sub(/"$/, "", _tok)
+        _count = split(_tok, _candidates, ",")
+        for (_i = 1; _i <= _count; _i++) {
+          split(_candidates[_i], _fields, " ")
+          emit(_fields[1])
         }
       }
     }
@@ -185,7 +199,7 @@ main() {
   if [ "$#" -gt 1 ]; then
     _usage
   fi
-  _main_dir="${1:-site}"
+  _main_dir="${1:-_site}"
   if [ ! -d "$_main_dir" ]; then
     echo "Error: directory not found: $_main_dir" >&2
     exit 1
