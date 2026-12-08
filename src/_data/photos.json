@@ -1,0 +1,86 @@
+{
+  "home": { "src": "homeSelf.png", "alt": "Susan standing at the end of a very narrow alley between old brick walls" },
+  "cover": { "src": "tornCover.jpg", "alt": "Cover of Torn Apart: a portrait of a girl with bobbed hair over a photograph of a school yard" },
+  "anthology": { "src": "time_for_giving_125w.jpg", "alt": "Cover of A Time for Giving" },
+  "contact": { "src": "contactSusan.png", "alt": "Portrait of Susan" },
+  "about": {
+    "portrait": { "src": "self.png", "alt": "Susan seated on a bench with a notebook and pen" },
+    "child": { "src": "susanYoung.png", "alt": "Susan as a toddler, holding a newspaper larger than she is" }
+  },
+  "places": [
+    { "src": "IMG_0077.JPG", "alt": "Nelson’s Column and Trafalgar Square in evening light", "caption": "London, England" },
+    { "src": "vancouver.png", "alt": "Vancouver and the North Shore mountains from the air", "caption": "Vancouver, B.C." },
+    { "src": "VeniceAlt.JPG", "alt": "A quiet Venetian canal reflecting tall painted houses", "caption": "Venice, Italy" }
+  ],
+  "stops": {
+    "slocan": { "src": "newdenver/SlocanLake1.JPG", "alt": "Slocan Lake seen from above, long and blue between forested mountains", "caption": "Slocan Lake, 2009" },
+    "newDenver": [
+      { "src": "newdenver/1NIMC-entranceSmall.jpg", "alt": "Dark wooden cabins and a gravel garden path", "caption": "Nikkei Internment Memorial Centre, 2009" },
+      { "src": "newdenver/3NIMC-cabin.JPG", "alt": "A small cabin of weathered boards with a stovepipe", "caption": "One of the preserved cabins" },
+      { "src": "newdenver/4cabinBed.JPG", "alt": "A bare plywood room with a wooden bed and folded clothes", "caption": "A bedroom" },
+      { "src": "newdenver/5woodSink.JPG", "alt": "A kitchen with a wooden sink under a small window and shelves of pots", "caption": "A kitchen with a wooden sink" }
+    ],
+    "rosebery": [
+      { "src": "periodphotos/roseberry 1942.jpg", "alt": "A dirt street lined on both sides with shacks and stacked lumber", "caption": "Rosebery, 1942", "credit": "Courtesy of the Japanese Canadian Cultural Centre" },
+      { "src": "newdenver/RoseberyNow.JPG", "alt": "An empty gravel clearing below forested hills", "caption": "Rosebery, 2009" }
+    ],
+    "kaslo": { "src": "newdenver/Langham.JPG", "alt": "The Langham, a three-storey cream wooden building with brown trim", "caption": "The Langham, Kaslo, 2009" },
+    "road": { "src": "newdenver/ND to Kaslo rd.JPG", "alt": "A winding road through a steep forested valley", "caption": "The road between New Denver and Kaslo, 2009" }
+  },
+  "period": {
+    "before": [
+      { "src": "periodphotos/2321 Oxford.jpg", "alt": "A girl sitting on a stone step at the gate of a white picket fence", "caption": "2321 Oxford Street in Vancouver was Mary’s family home in <cite>Torn Apart</cite>. In real life, my mother lived there until 1942. The house was later torn down along with many others on that street. An apartment building stands there today." },
+      { "src": "periodphotos/Molly_Skippy.jpg", "alt": "A girl holding a small white dog in a garden", "caption": "My mother and Skippy, the family dog that was the inspiration for Rags in <cite>Torn Apart</cite>." },
+      { "src": "periodphotos/Margaret C.jpg", "alt": "A fair-haired girl in a white blouse standing in front of a tent", "caption": "This photo, taken at Guide camp, shows my mother’s childhood friend and fellow Girl Guide, Margaret Carlson, the model for Maggie." },
+      { "src": "periodphotos/Templeton.jpg", "alt": "A class of students and their teacher posed in rows outside a school", "caption": "My mother’s class photo at Templeton Junior High in Vancouver. She appears in the front row, beside the teacher." },
+      { "src": "periodphotos/grandpa.jpg", "alt": "Studio portrait of an older man in a dark suit, seated, with the handwritten note Grandpa 1935", "caption": "My mother’s grandfather, the inspiration for Mary’s <i>geechan</i>." },
+      { "src": "periodphotos/Molly1941strawb.jpg", "alt": "A smiling young girl standing with a bicycle in a field", "caption": "This photo was taken in 1941 when my mother went strawberry picking, the same summer that Mary does." }
+    ],
+    "camps": [
+      { "src": "periodphotos/yellowperilGSmall.jpg", "alt": "A board game box titled Yellow Peril with its red and blue playing board", "caption": "There really was a Yellow Peril game. This one belonged to Joy Kogawa and her brother and was played by them while they were interned in Slocan.", "credit": "Courtesy of Galt Museum &amp; Archives of Lethbridge" },
+      { "src": "periodphotos/early tent housing slocan 1942.jpg", "alt": "Two long rows of canvas tents below a forested slope", "caption": "These tents in Slocan are like the ones Mary sees in New Denver.", "credit": "Courtesy of the Japanese Canadian Cultural Centre" }
+    ],
+    "winter": [
+      { "src": "periodphotos/snowKaslo.jpg", "alt": "Deep snow banked along a road past low buildings and trees", "caption": "Kaslo" },
+      { "src": "periodphotos/snowTashme.jpg", "alt": "A snow-covered flat with a row of buildings below a mountain", "caption": "Tashme" },
+      { "src": "newdenver/RoseberySnow.JPG", "alt": "A long wooden hut hung with icicles, deep in snow", "caption": "Rosebery", "credit": "Courtesy of Kyoko Takahara, Nikkei Internment Memorial Centre" }
+    ],
+    "after": [
+      { "src": "periodphotos/boating.jpg", "alt": "Three young women in a rowboat on a lake", "caption": "When I was a young girl unaware of the evacuation, I envied my mother’s and her friends’ life in the B.C. interior! Here they are boating on Slocan Lake in 1943." },
+      { "src": "periodphotos/StAnthonys.jpg", "alt": "A congregation of children, adults and nuns posed outside a white wooden church", "caption": "My mother and her family with other members of the congregation of St. Anthony’s parish in New Denver on Easter Sunday, 1944." }
+    ]
+  },
+  "album": [
+    { "src": "susanMum.png", "alt": "Susan and her mother smiling together at a restaurant table", "caption": "Susan and her mother Molly (n&eacute;e Iwasaki) Aihoshi." },
+    { "src": "Venice bookshop.JPG", "alt": "Susan beside the green door of a crowded bookshop", "caption": "Doubly content&mdash;in a bookshop and in Venice." },
+    { "src": "Caydence and me-chalk.JPG", "alt": "Susan crouching to draw with chalk on a driveway while a girl watches", "caption": "Drawing and writing with Caydence, using sidewalk chalk." },
+    { "src": "reading with Aidan.JPG", "alt": "Susan reading a picture book with a child", "caption": "Reading with Aidan at Nana’s house." },
+    { "src": "Lucy and crab.JPG", "alt": "A small girl in a wool hat on a rocky shore", "caption": "Lucy finds a crab while we hunt for oysters in the Pacific northwest." },
+    { "src": "Williams Lake.JPG", "alt": "Susan and two older women talking around a dining table", "caption": "This photo was taken in Williams Lake, B.C. in 2009 when I interviewed my mother’s childhood friend Margaret (right) and her sister Ina for <cite>Torn Apart</cite>." },
+    { "src": "Toronto from air.JPG", "alt": "Downtown Toronto, the CN Tower and the lake from the air", "caption": "Toronto from the air, as seen on a return flight from Vancouver." },
+    { "src": "Dungeness spit.JPG", "alt": "A long dark pebble beach below a wooded bluff", "caption": "Dungeness Spit on the north coast of the Olympic Peninsula." },
+    { "src": "Cayuta hammock.JPG", "alt": "A hammock under a large leafy tree on a sunny lawn", "caption": "Relaxing under the big tree at our friends’ home in Cayuta, New York. Their hammock has been a favourite summer spot of mine for many years." },
+    { "src": "Susan & Roger StevestonSmall.jpg", "alt": "Susan and Roger standing together on a sunny waterfront", "caption": "My husband Roger and I in Steveston, B.C." },
+    { "src": "Kids and Santa.JPG", "alt": "A man with a white beard and two children, all in Santa hats", "caption": "Pacey and Caydence with someone who looks a lot like Santa Claus." },
+    { "src": "Me and 1942 Ford.JPG", "alt": "A glossy black 1940s sedan with white-walled tires, Susan at the window", "caption": "I was ecstatic to be able to ride in this 1942 Ford sedan, meticulously restored by Josh Coyle of Charleston, South Carolina." },
+    { "src": "OLA signing.JPG", "alt": "Susan signing a book at a Scholastic booth", "caption": "Signing books for Scholastic at the 2012 OLA Superconference." }
+  ],
+  "launch": [
+    { "src": "01-20120422.jpg", "alt": "A wide view of the cultural centre lobby and hall", "caption": "The Japanese Canadian Cultural Centre with Shokokai Court on the left, where Susan’s book launch took place, the reception desk in the centre, and the hallway to the dojo rooms on the right.", "credit": "Photo courtesy Steven Kaji" },
+    { "src": "02-20120422.jpg", "alt": "Guests taking seats facing a projection screen", "caption": "The room begins to fill.", "credit": "Photo courtesy Steven Kaji" },
+    { "src": "03-20120422s.jpg", "alt": "Adults and children queueing at a book table", "caption": "Lining up to buy books." },
+    { "src": "04-20120422s.jpg", "alt": "Rows of seated guests behind chairs marked reserved", "caption": "Still more people." },
+    { "src": "05-20120422s.jpg", "alt": "A man speaking at a clear lectern beside a screen showing the book cover", "caption": "Ken Noma of the National Association of Japanese Canadians opens the launch." },
+    { "src": "06-20120422s.jpg", "alt": "A man reading at the lectern beside the screen", "caption": "Peter Wakayama, Vice-President of the Heritage Committee of the Cultural Centre, introduces Susan." },
+    { "src": "07-20120422s.jpg", "alt": "Susan at the lectern in front of a wave-shaped patterned wall", "caption": "Getting ready to address the crowd.", "credit": "Photo courtesy Wendy B. Marvel" },
+    { "src": "08-20120422s.jpg", "alt": "A full hall seen from the back row", "caption": "The gathering from a rear view." },
+    { "src": "09-20120422s.jpg", "alt": "Susan reading aloud into a microphone", "caption": "The reading begins.", "credit": "Photo courtesy Wendy B. Marvel" },
+    { "src": "10-2020422s.jpg", "alt": "The audience and stage seen from one side of the hall", "caption": "Side view of Shokokai Court as Susan reads." },
+    { "src": "11-20120422s.jpg", "alt": "A black and white group photograph projected on the screen before the audience", "caption": "Susan’s slideshow ends with a 1943 photo of the New Denver school staff, at least three of whom were present at the launch!" },
+    { "src": "12-20120422s.jpg", "alt": "Susan signing a copy of the book", "caption": "The book signing begins." },
+    { "src": "13-20120422s.jpg", "alt": "A line of guests at the signing table", "caption": "The long lineup for signed copies." },
+    { "src": "14-20120422s.jpg", "alt": "More guests waiting at the signing table", "caption": "Still more people lining up." },
+    { "src": "15-20120422s.jpg", "alt": "Susan seated between two girls holding books", "caption": "Susan was thrilled to meet Diana Brimbecom and Maia Sinkins, who reviewed <cite>Torn Apart</cite> for the National Post on March 16, 2012." },
+    { "src": "16-20120422s.jpg", "alt": "Susan standing behind her seated mother in front of the projected book cover", "caption": "Susan and her mother, Molly Iwasaki Aihoshi, share a quiet moment at the end of the launch." }
+  ]
+}

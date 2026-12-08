@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: Photos
+description: Photographs from Susan Aihoshi's family, travels and the launch of Torn Apart.
+---
+<div class="column page-title">
+  <h1>Photos</h1>
+</div>
+
+<section class="column split" aria-labelledby="album-title">
+  <h2 id="album-title">Album</h2>
+  <div>{% gallery photos.album %}</div>
+</section>
+
+<section class="column split" id="launch" aria-labelledby="launch-title">
+  <h2 id="launch-title">Book launch, April 22, 2012</h2>
+  <div>
+    <p>Earth Day&mdash;April 22, 2012, was a sunny but cool day for the <cite>Torn Apart</cite> book launch at
+    Toronto&rsquo;s Japanese Canadian Cultural Centre.</p>
+    <p>Sponsored by the Heritage Committee of the centre, along with the Greater Toronto Chapter of the National
+    Association of Japanese Canadians, the event attracted over 130 guests for a reading, slideshow, and book
+    signing. All photos below are courtesy Karri Yano, unless otherwise indicated.</p>
+    {% gallery photos.launch %}
+  </div>
+</section>

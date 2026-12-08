@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Reading and links
+description: Books, films, museums and organizations about the Japanese Canadian internment, chosen by Susan Aihoshi.
+---
+<div class="column page-title">
+  <h1>Reading and links</h1>
+  <p class="standfirst">Books, films and places for learning more about Japanese Canadian history</p>
+</div>
+
+{% for group in links %}
+<section class="column split" aria-labelledby="{{ group.id }}-title">
+  <h2 id="{{ group.id }}-title">{{ group.heading }}</h2>
+  <div>
+    <ul class="entries">
+      {% for entry in group.entries %}
+      <li>
+        {% if entry.url %}<a href="{{ entry.url }}">{{ entry.title }}</a>{% else %}<span class="title">{{ entry.title }}</span>{% endif %}
+        {% if entry.by %}<span class="note">{{ entry.by }}</span>{% endif %}
+        <p>{{ entry.note }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endfor %}

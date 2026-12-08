@@ -1,0 +1,9 @@
+[
+  { "from": "news.html", "to": "index.html#news", "title": "News" },
+  { "from": "reviews.html", "to": "tornapart.html#reviews", "title": "Reviews" },
+  { "from": "tornapartfaq.html", "to": "tornapart.html#questions", "title": "Questions" },
+  { "from": "tornapartperiodphotos.html", "to": "tornapartbackground.html#period-photos", "title": "Period photos" },
+  { "from": "tornapartrelated.html", "to": "links.html", "title": "Related books and films" },
+  { "from": "tornapartlinks.html", "to": "links.html", "title": "Links" },
+  { "from": "launchphotos.html", "to": "photos.html#launch", "title": "Book launch photos" }
+]

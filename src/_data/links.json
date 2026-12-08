@@ -1,0 +1,50 @@
+[
+  {
+    "id": "books",
+    "heading": "Books for young readers",
+    "entries": [
+      { "title": "Caged Eagles", "by": "Eric Walters, Orca Books, 2000", "note": "14-year-old Tadashi Fukushima and his family are forced to abandon their home in a fishing village and journey to Vancouver. The family is separated at the Hastings Park detention centre where they await an uncertain fate." },
+      { "title": "A Child in Prison Camp", "by": "Shizuye Takashima, Tundra Books, 1971", "note": "Drawing on her own childhood experience, artist Shizuye Takashima offers a poignant tale of her family’s evacuation and internment in New Denver." },
+      { "title": "Mr. Hiroshi’s Garden", "by": "Maxine Trottier, Fitzhenry and Whiteside, 2006", "note": "Originally published as Flags, this book for younger readers describes the friendship between a prairie girl visiting her grandmother on the west coast and a Japanese gardener." },
+      { "title": "Naomi’s Road", "by": "Joy Kogawa, Fitzhenry and Whiteside, 2005 updated edition", "note": "Based on Joy Kogawa’s award-winning novel Obasan, the story of Naomi Nakane’s experience of the evacuation is sensitively told." },
+      { "title": "Naomi’s Tree", "by": "Joy Kogawa, Fitzhenry and Whiteside, 2010", "note": "A companion book to Naomi’s Road, this volume looks at the story behind the cherry tree that grew in the yard of Joy Kogawa’s family home." },
+      { "title": "The Reunion", "by": "Jacqueline Pearce, Orca Books, 2002", "note": "In a small town on Vancouver Island during WWII, a feud between a Sikh girl and her Japanese Canadian friend finds resolution decades later." },
+      { "title": "A Time for Giving", "by": "Scholastic Canada, Dear Canada anthology", "url": "https://www.scholastic.ca/dearcanada/books/atimeforgiving.htm", "note": "The short story \"Dear Sachi\" looks at more of Mary’s challenges while living in the remote B.C. interior." }
+    ]
+  },
+  {
+    "id": "films",
+    "heading": "Films",
+    "entries": [
+      { "title": "Henry’s Glasses", "by": "Written and directed by Brendan Uegama, Directors Guild of Canada/LNG Productions, 2010", "url": "https://www.wix.com/bmkubmku/black-tree-pictures", "note": "A short film set in a re-created B.C. internment camp about the gift of a magical pair of glasses to a young boy from his grandfather." },
+      { "title": "Sleeping Tigers: The Asahi Baseball Story", "by": "Directed by Jari Osborne, NFB, 2003", "url": "https://www.nfb.ca/film/sleeping_tigers_the_asahi_baseball_story/", "note": "A documentary about the famed baseball team." },
+      { "title": "Obachan’s Garden", "by": "Linda Ohama", "url": "https://www.nfb.ca/film/obachans_garden/", "note": "A documentary film about her grandmother, who came to Canada as a ‘picture bride’, lived through the internment years and is reunited with a long lost daughter." },
+      { "title": "Force of Nature: The David Suzuki Movie", "by": "Sturla Gunnarsson", "note": "A documentary on David Suzuki, chronicling the scientist’s life and thoughts." }
+    ]
+  },
+  {
+    "id": "places",
+    "heading": "Museums and organizations",
+    "entries": [
+      { "title": "Nikkei Internment Memorial Centre", "url": "https://newdenver.ca/nikkei/", "note": "A national historic site in New Denver, B.C." },
+      { "title": "Japanese Canadian Museum at the Langham", "url": "https://thelangham.ca/japanese-canadian-museum/", "note": "In Kaslo, B.C., in the building that once housed interned families." },
+      { "title": "Japanese Canadian Cultural Centre", "url": "https://www.jccc.on.ca/", "note": "The gathering point for people of Japanese heritage in the Greater Toronto Area, the centre provides workshops, cultural classes and other activities as well as hosting conferences and art and photography exhibits." },
+      { "title": "Nikkei National Museum and Cultural Centre", "url": "https://centre.nikkeiplace.org/", "note": "Located in Burnaby, B.C., it is the Lower Mainland’s primary resource for exploring, sharing and preserving Japanese Canadian culture. An excellent resource for information about the Japanese Canadian community in the past as well as today." },
+      { "title": "National Association of Japanese Canadians", "url": "https://najc.ca/", "note": "An organization that focuses on human rights and community development." },
+      { "title": "Kogawa House", "url": "https://www.kogawahouse.com/wp/", "note": "Joy Kogawa’s childhood home in Vancouver was purchased by the Land Conservancy of B.C. in 2006 and is home to a writer-in-residence program." }
+    ]
+  },
+  {
+    "id": "reading",
+    "heading": "History and news",
+    "entries": [
+      { "title": "Japanese Canadian History", "url": "https://japanesecanadianhistory.net/", "note": "A website primarily for teachers with information and resources about Japanese Canadians." },
+      { "title": "Vanishing B.C.: internment sites in the Slocan Valley", "url": "http://www.michaelkluckner.com/bciw4slocan.html", "note": "An interesting site from watercolour artist Michael Kluckner, who has painted many abandoned villages and buildings throughout B.C." },
+      { "title": "Dear Canada", "url": "https://www.scholastic.ca/dearcanada/", "note": "Scholastic Canada’s series of fictional diaries about real historical events brings Canadian history to life for young people." },
+      { "title": "The Bulletin", "url": "https://jccabulletin-geppo.ca/", "note": "An online newsletter published by the Japanese Canadian Citizens Association based in Vancouver." },
+      { "title": "Nikkei Voice", "url": "http://nikkeivoice.ca/", "note": "A bilingual English and Japanese monthly newspaper." },
+      { "title": "Asahi baseball team", "note": "Canada’s Virtual Museum offered a wonderful exhibit detailing the exploits of the famed west coast team until their disbanding after Pearl Harbor. The exhibit is no longer online." },
+      { "title": "Canadian Nikkei", "note": "A timeline outlining the history of the Japanese in Canada from their first arrival to modern times. The site is no longer online." }
+    ]
+  }
+]

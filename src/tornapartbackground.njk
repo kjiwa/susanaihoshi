@@ -1,0 +1,91 @@
+---
+layout: base.njk
+title: Behind the book
+description: The places, research trip and family photographs behind Susan Aihoshi's Torn Apart.
+---
+{% from "route.njk" import route %}
+<div class="column page-title">
+  <h1>Behind the book</h1>
+  <p class="standfirst">The places and family photographs behind <cite>Torn Apart</cite></p>
+</div>
+
+<section class="column split" aria-labelledby="war-title">
+  <h2 id="war-title">From Vancouver to Toronto</h2>
+  <div>{{ route(routes.war) }}</div>
+</section>
+
+<section class="column split" aria-labelledby="trip-title">
+  <h2 id="trip-title">The research trip</h2>
+  <div>
+    <p>In September 2009, I travelled to Alberta and British Columbia to research material
+    for <cite>Torn Apart</cite>. Here is how I came to visit some of the places that are described in the book
+    and to learn more about Japanese Canadian history as well as my own family&rsquo;s.</p>
+    {{ route(routes.research) }}
+    <p>My journey began in Red Deer, Alberta, where I interviewed my father&rsquo;s oldest
+    brother. He told me fascinating stories, not only of the Aihoshi family&rsquo;s life in
+    Vancouver before the war but what happened after Pearl Harbor.</p>
+    <p>Leaving Alberta, I crossed the Rockies and headed to the remote Slocan Valley
+    where many of the internment camps for Japanese Canadians were located during
+    World War II.</p>
+    {% figure photos.stops.slocan %}
+  </div>
+</section>
+
+<section class="column split" aria-labelledby="denver-title">
+  <h2 id="denver-title">New Denver</h2>
+  <div>
+    <p>Both my mother and my father&rsquo;s families had been sent to New Denver, a small
+    village on the shores of Slocan Lake. Back then New Denver&rsquo;s population was about
+    300 people, so an influx of over a thousand Japanese Canadians had a dramatic
+    effect. Today, most of them have left but the village is the location of the
+    <a href="https://newdenver.ca/nikkei/">Nikkei Internment Memorial Centre</a>,
+    a national historic site.</p>
+    <p>It was a very moving experience for me to walk through some of the buildings
+    where families like my own once lived.</p>
+    {% gallery photos.stops.newDenver %}
+  </div>
+</section>
+
+<section class="column split" aria-labelledby="rosebery-title">
+  <h2 id="rosebery-title">Rosebery</h2>
+  <div>
+    <p>In Rosebery, another internment camp north of New Denver, nothing exists today to
+    show that several hundred people once lived there and where my mother and her
+    sister taught school.</p>
+    {% gallery photos.stops.rosebery, "pair" %}
+  </div>
+</section>
+
+<section class="column split" aria-labelledby="kaslo-title">
+  <h2 id="kaslo-title">Kaslo and Sandon</h2>
+  <div>
+    <p>Not far from New Denver is Kaslo, another town where Japanese Canadians were
+    interned. The Langham Hotel once housed several of them but today the Langham
+    is home to the Langham Cultural Society. In the old building, visitors can tour the
+    <a href="https://thelangham.ca/japanese-canadian-museum/">Japanese Canadian Museum</a> and see
+    how entire families were crammed into hotel rooms meant for one or two people.</p>
+    {% figure photos.stops.kaslo %}
+    <p>Along a winding road between New Denver and Kaslo is Sandon, once a thriving
+    mining town and now largely abandoned. It was here that my father, uncle and their
+    friends fixed up the old buildings to house Japanese Canadians sent from Hastings
+    Park. My uncle told me some unforgettable stories about Sandon and New Denver,
+    some of which appear in <cite>Torn Apart</cite>.</p>
+    {% figure photos.stops.road %}
+  </div>
+</section>
+
+<section class="column split" id="period-photos" aria-labelledby="period-title">
+  <h2 id="period-title">Period photos</h2>
+  <div>
+    <h3>Before the war</h3>
+    {% gallery photos.period.before %}
+    <h3>The camps</h3>
+    {% gallery photos.period.camps %}
+    <h3>The first winter</h3>
+    <p>There was record snow in the internment camps during the winter of 1942 to 1943.
+    The third one shows Rosebery where Mary and her family spend those terrible few weeks.</p>
+    {% gallery photos.period.winter %}
+    <h3>Life in the interior</h3>
+    {% gallery photos.period.after %}
+  </div>
+</section>

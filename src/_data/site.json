@@ -1,0 +1,13 @@
+{
+  "name": "Susan Aihoshi",
+  "copyright": "Copyright Susan Aihoshi 2021",
+  "email": { "user": "susan", "domain": "susanaihoshi.ca" },
+  "nav": [
+    { "url": "tornapart.html", "label": "Torn Apart" },
+    { "url": "tornapartbackground.html", "label": "Behind the book" },
+    { "url": "about.html", "label": "About" },
+    { "url": "photos.html", "label": "Photos" },
+    { "url": "links.html", "label": "Reading and links" },
+    { "url": "contact.html", "label": "Contact" }
+  ]
+}

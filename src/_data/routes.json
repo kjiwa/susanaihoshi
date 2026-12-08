@@ -1,0 +1,16 @@
+{
+  "war": [
+    { "place": "Vancouver", "when": "Until 1942", "note": "Susan’s parents grew up here. Her mother’s family lived at 2321 Oxford Street, which became Mary’s address." },
+    { "place": "Hastings Park", "when": "1942", "note": "The Vancouver detention centre from which Japanese Canadians were sent inland." },
+    { "place": "Sandon", "when": "1942", "note": "A mining town where Susan’s father, uncle and their friends fixed up old buildings to house people sent from Hastings Park." },
+    { "place": "New Denver", "when": "From 1942", "note": "Both her mother’s and her father’s families were sent to this village on Slocan Lake." },
+    { "place": "Rosebery", "when": "During the war", "note": "A camp north of New Denver where her mother and aunt taught school." },
+    { "place": "Kaslo", "when": "During the war", "note": "Another internment town, where families were crammed into the rooms of the Langham Hotel." },
+    { "place": "Toronto", "when": "After the war", "note": "Not allowed to remain in British Columbia, the families moved here." }
+  ],
+  "research": [
+    { "place": "Red Deer, Alberta", "when": "September 2009", "note": "Interviewing her father’s oldest brother." },
+    { "place": "Slocan Valley", "when": "September 2009", "note": "New Denver, Rosebery, Kaslo and Sandon." },
+    { "place": "Williams Lake", "when": "2009", "note": "Interviewing Margaret, her mother’s childhood friend, and Margaret’s sister Ina." }
+  ]
+}

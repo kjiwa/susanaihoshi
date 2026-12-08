@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if home %}{{ site.name }}{% else %}{{ title }} - {{ site.name }}{% endif %}</title>
+<meta name="description" content="{{ description }}">
+<meta name="theme-color" content="#14313d" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a1c24" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="column">
+    {% if not home %}<a class="brand" href="index.html">{{ site.name }}</a>{% endif %}
+    <nav aria-label="Site">
+      <ul>
+        {% if home %}<li><a href="index.html" aria-current="page">Home</a></li>{% endif %}
+        {% for item in site.nav %}
+        <li><a href="{{ item.url }}"{% if item.url == page.url.slice(1) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{{ content | safe }}
+</main>
+<footer class="colophon">
+  <div class="column">
+    <p>&copy; {{ site.copyright }}</p>
+    <p>All photos copyright {{ site.name }} except as indicated.</p>
+  </div>
+</footer>
+</body>
+</html>

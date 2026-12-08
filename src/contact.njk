@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Contact
+description: How to reach Susan Aihoshi.
+---
+<div class="column page-title">
+  <h1>Contact</h1>
+</div>
+
+<section class="column split" aria-labelledby="write-title">
+  <div class="rail">
+    <h2 id="write-title">Write to Susan</h2>
+    {% figure photos.contact, "portrait", "14rem" %}
+  </div>
+  <div>
+    <p>If you have any questions about <cite>Torn Apart</cite> or would like to get in touch with Susan about
+    anything else, you can reach her by email or on Facebook.</p>
+    <ul class="entries">
+      <li><span id="email" data-user="{{ site.email.user }}" data-domain="{{ site.email.domain }}">Email:
+        {{ site.email.user }} at {{ site.email.domain }}</span></li>
+      <li><a href="https://www.facebook.com/profile.php?id=100003134818110">Add me on Facebook</a></li>
+      <li><a href="https://www.facebook.com/people/Torn-Apart/100063979173176/">Torn Apart Facebook Page</a></li>
+    </ul>
+  </div>
+</section>
+
+<script>
+  {
+    const slot = document.getElementById("email");
+    const link = document.createElement("a");
+    const address = `${slot.dataset.user}@${slot.dataset.domain}`;
+    link.href = `mailto:${address}`;
+    link.textContent = `Email ${address}`;
+    slot.replaceChildren(link);
+  }
+</script>

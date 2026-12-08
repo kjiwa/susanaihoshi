@@ -1,0 +1,24 @@
+---
+pagination:
+  data: redirects
+  size: 1
+  alias: redirect
+permalink: "{{ redirect.from }}"
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url={{ redirect.to }}">
+<link rel="canonical" href="{{ redirect.to }}">
+<link rel="stylesheet" href="css/site.css">
+<title>{{ redirect.title }} moved - {{ site.name }}</title>
+</head>
+<body>
+<main class="moved">
+<h1>This page has moved</h1>
+<p><a href="{{ redirect.to }}">Go to {{ redirect.title }}</a></p>
+</main>
+</body>
+</html>

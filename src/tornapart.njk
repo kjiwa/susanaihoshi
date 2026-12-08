@@ -1,0 +1,121 @@
+---
+layout: base.njk
+title: Torn Apart
+description: Torn Apart, The Internment Diary of Mary Kobayashi, by Susan Aihoshi. A Dear Canada title from Scholastic Canada.
+---
+<div class="column page-title">
+  <h1><cite>Torn Apart</cite></h1>
+  <p class="standfirst">The Internment Diary of Mary Kobayashi, Vancouver, British Columbia, 1941</p>
+</div>
+
+<section class="column split" aria-labelledby="story-title">
+  <div class="rail">
+    <h2 id="story-title">The story</h2>
+    {% figure photos.cover, "cover", "14rem" %}
+  </div>
+  <div>
+    <p>This poignant title in the award-winning Dear Canada series explores a young Japanese Canadian girl&rsquo;s life
+    in British Columbia, leading up to her experiences at an internment camp.</p>
+    <p>In 1941 Mary Kobayashi, a Canadian-born Japanese girl, is enjoying her life and family in Vancouver.
+    She likes school, her friends, and above all else she yearns to have her own bicycle.
+    Although WWII is raging elsewhere, Mary&rsquo;s world has been scarcely affected.</p>
+    <p>On December 7, 1941, Japan attacks Pearl Harbor &hellip; and everything changes.</p>
+    <p>Suddenly a war of suspicion and prejudice erupts on the home front.
+    Japanese Canadians are stripped of their rights, their jobs and their homes.
+    Mary is terrified when her family is torn apart and shipped to various work camps.
+    She and her two sisters are sent, alone, to a primitive internment camp in B.C.&rsquo;s remote interior.
+    Here Mary spends the duration of the war, frightened and uncertain about how it will all end.</p>
+    <p>Author Susan Aihoshi draws from her own family&rsquo;s experiences during &ldquo;The Uprooting&rdquo; of the
+    Japanese in B.C. during WWII to craft this important addition to the
+    <a href="https://www.scholastic.ca/dearcanada/">Dear Canada series</a>.</p>
+  </div>
+</section>
+
+<section class="column split" aria-labelledby="buy-title">
+  <h2 id="buy-title">Get the book</h2>
+  <div>
+    <p>Buy <cite>Torn Apart</cite> from your local bookseller. Or find it online:</p>
+    <ul class="link-row">
+      <li><a href="https://www.scholastic.ca/our-books/book/dear-canada-torn-apart-9780439946605">Scholastic Canada</a></li>
+      <li><a href="https://www.amazon.ca/dp/0439946603">Amazon.ca</a></li>
+    </ul>
+    <div class="beside">
+      <p>Read more about Mary Kobayashi&rsquo;s life in the internment camp in Scholastic Canada&rsquo;s anthology,
+      <a href="https://www.scholastic.ca/dearcanada/books/atimeforgiving.htm"><cite>A Time for Giving</cite></a>.
+      The short story, &ldquo;Dear Sachi,&rdquo; looks at more of Mary&rsquo;s challenges while living in the remote B.C. interior.</p>
+      {% figure photos.anthology, "narrow", "8rem" %}
+    </div>
+  </div>
+</section>
+
+<section class="column split" id="reviews" aria-labelledby="reviews-title">
+  <h2 id="reviews-title">Reviews and notices</h2>
+  <div>
+    {% for review in reviews %}
+    <figure class="review">
+      <blockquote><p>&ldquo;{{ review.quote }}&rdquo;</p></blockquote>
+      <figcaption>{% if review.url %}<a href="{{ review.url }}">{{ review.source }}</a>{% else %}{{ review.source }}{% endif %}, {{ review.date }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="column split" aria-labelledby="classroom-title">
+  <h2 id="classroom-title">For classrooms</h2>
+  <div>
+    <ul class="entries">
+      <li><a href="https://www.scholastic.ca/dearcanada/teaching/pdfs/TornApartDiscussion.pdf">Discussion guide from Scholastic Canada (PDF)</a></li>
+      <li><a href="tornapartbackground.html#period-photos">Photographs of the people and places in Mary&rsquo;s diary</a></li>
+      <li><a href="links.html">More books and films about the internment</a></li>
+      <li><a href="contact.html">Write to Susan with a question</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="column split" id="questions" aria-labelledby="questions-title">
+  <h2 id="questions-title">Questions readers ask</h2>
+  <div>
+    <h3>Was Mary Kobayashi a real person?</h3>
+    <p>No, Mary is an imaginary character. But her home at 2321 Oxford Street was the same address of my
+    mother&rsquo;s real family home in Vancouver.</p>
+
+    <h3>Did the events that Mary describes in her diary really happen to your mother?</h3>
+    <p>Yes, some of the same things that happen to Mary also happened to my mother.
+    My mother did steal some of her own <i lang="ja-Latn">geechan</i>&rsquo;s Maple Buds, he chased her into the
+    cherry tree and the branch broke, just like Mary! My mother was also a Girl Guide
+    like Mary, attended Templeton Junior High and was a bit of a tomboy. My mother&rsquo;s
+    oldest brother went to Schreiber, just like Mary&rsquo;s brother Tad. But not everything
+    that happened to Mary and her family happened to my mother. For example, my
+    mother did not have two older brothers, only one.</p>
+
+    <h3>Where did you get the ideas for the things that weren&rsquo;t part of your mother&rsquo;s life?</h3>
+    <p>That is where I had to do my research. I read books that described what happened
+    to Japanese Canadians living during that time and looked up old newspapers,
+    magazines and photographs. I also interviewed many other older Japanese people
+    besides my mother, my aunts, uncles and others not related to me. I also spoke to
+    my mother&rsquo;s childhood friend from the war years. She was not Japanese so it gave
+    me another perspective on those past events.</p>
+
+    <h3>What did you learn when you were writing this book?</h3>
+    <p>I discovered how the flourishing community of Japanese Canadians in B.C. was
+    literally &ldquo;torn apart&rdquo; by the evacuation and relocation. Although I am a
+    third-generation Japanese Canadian, it wasn&rsquo;t until I wrote this book that I realized how
+    much of my own cultural heritage was lost due to those long ago events.</p>
+
+    <h3>What was the hardest thing about writing <cite>Torn Apart</cite>?</h3>
+    <p>While this book is a work of fiction, any mention of real events had to be totally
+    accurate. I had to make sure that the books that Mary was reading were available
+    back then, as well as the chocolate bars and other candy. I even had to make sure
+    the movies Mary and her friends went to see were actually running in the Vancouver
+    theatres at the time! But I had the help of a fact-checker as well as a historical
+    consultant, who both made sure everything was as true as possible.</p>
+
+    <h3>What was the best thing about writing the book?</h3>
+    <p>It&rsquo;s hard to pick just one thing. I had lots of fun incorporating some of the stories
+    my mother and aunts and uncles told me into Mary&rsquo;s diary. I will also never forget
+    my visit to New Denver to see the place where both my parents&rsquo; families were sent
+    to back in 1942. And it&rsquo;s been wonderful how the research I did has brought me
+    into contact with the Japanese Canadian community again. I feel as if I have been
+    reconnected with a wonderful new family.</p>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+{% macro route(stops) %}
+<ol class="route">
+  {% for stop in stops %}
+  <li>
+    <p class="place">{{ stop.place }} <span class="when">{{ stop.when }}</span></p>
+    <p>{{ stop.note }}</p>
+  </li>
+  {% endfor %}
+</ol>
+{% endmacro %}

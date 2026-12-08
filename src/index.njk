@@ -1,0 +1,68 @@
+---
+layout: base.njk
+home: true
+title: Home
+description: Susan Aihoshi is a sansei writer and editor in Toronto, and the author of Torn Apart, a Dear Canada diary of the Japanese Canadian internment.
+---
+<div class="hero">
+  <div class="column hero-top">
+    <div class="hero-words">
+      <h1>{{ site.name }}</h1>
+      <p>A sansei writer and editor in Toronto, and the author of <cite>Torn Apart</cite>.</p>
+      <p><a class="button" href="tornapart.html">About the book</a></p>
+    </div>
+    <a class="hero-cover" href="tornapart.html">
+      <img src="img/cover.jpg" width="259" height="360" alt="Cover of Torn Apart: The Internment Diary of Mary Kobayashi">
+    </a>
+  </div>
+  {% include "landscape.njk" %}
+</div>
+
+<section class="column split" id="news" aria-labelledby="news-title">
+  <h2 id="news-title">Now writing</h2>
+  <div>
+    <p>Susan is still working on a full-length book based on the riveting story introduced to her by
+    Stewart Muir&rsquo;s 2013 six-part article in the <cite>Vancouver Sun</cite> called &ldquo;Merciful Injustice.&rdquo;
+    It described the tragic murder of 27-year-old Yoshiyuki Uno during the robbery of his parents&rsquo; Vancouver
+    confectionery store by a gang of young white men on January 16, 1942. The shooter was a Canadian soldier,
+    so the subsequent trial and its aftermath were sensational in a city divided by anti-Japanese feelings after
+    the recent bombing of Pearl Harbor.</p>
+  </div>
+</section>
+
+<section class="column split" aria-labelledby="book-title">
+  <h2 id="book-title"><cite>Torn Apart</cite></h2>
+  <div>
+    <p>With the publication of Scholastic Canada&rsquo;s <cite>Torn Apart</cite>, a volume in their acclaimed
+    Dear Canada series, Susan became an author. Her book explores the experiences of a young girl living in
+    Vancouver in 1941 and what happens to her and her family after Japan bombs Pearl Harbor.</p>
+    <ul class="link-row">
+      <li><a href="tornapart.html">The book and its reviews</a></li>
+      <li><a href="tornapartbackground.html">The places and photographs behind it</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="remember" aria-label="In Susan's words">
+  <figure class="column">
+    <blockquote><p>History isn&rsquo;t just what happened in the past; it&rsquo;s also what we decide to remember.</p></blockquote>
+    <figcaption>Susan Aihoshi, in an <a href="https://discovernikkei.org/en/journal/2012/4/4/susan-aihoshi/">interview with Discover Nikkei</a>, 2012</figcaption>
+  </figure>
+</section>
+
+<section class="column split" aria-labelledby="welcome-title">
+  <h2 id="welcome-title">Welcome</h2>
+  <div class="beside">
+    <div>
+      <p>Welcome to Susan&rsquo;s website. Please enter and explore.</p>
+      <p>Susan Aihoshi is a <i lang="ja-Latn">sansei</i>, or third generation Japanese Canadian. She was born in
+      Toronto, a city she loves and where she has lived all her life.</p>
+      <p>She studied at the University of Toronto and has two degrees in English literature.
+      Susan has worked in publishing for most of her career.</p>
+      <p>Susan has a special interest in Japanese Canadian issues.
+      She is currently researching material for another book about the internment years.</p>
+      <ul class="link-row"><li><a href="about.html">More about Susan</a></li></ul>
+    </div>
+    {% figure photos.home, "narrow", "12rem" %}
+  </div>
+</section>
