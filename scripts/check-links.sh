@@ -196,7 +196,7 @@ main() {
   _require_cmd sed
   _require_cmd sort
 
-  _main_tmp=$(mktemp -d)
+  _main_tmp=$(mktemp -d "${TMPDIR:-/tmp}/check-links.XXXXXX")
   trap 'rm -rf "$_main_tmp"' EXIT
 
   _main_links="$_main_tmp/links.tsv"
